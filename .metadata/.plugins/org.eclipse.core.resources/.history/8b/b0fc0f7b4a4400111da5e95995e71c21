@@ -1,0 +1,28 @@
+package com.ty;
+
+import java.io.FileInputStream;
+import java.io.IOException;
+import java.sql.DriverManager;
+import java.util.Properties;
+
+public class InsertData {
+	public static void main(String[] args) throws IOException, ClassNotFoundException {
+		FileInputStream f = new FileInputStream("db.properties");
+		Properties p = new Properties();
+		p.load(f);
+		String driveraddress = p.getProperty("driverclasspath");
+
+		// load and register the driver
+		Class.forName(driveraddress);
+
+		// create the connection
+		DriverManager.getConnection(p.getProperty("url"));
+
+		// create the statement
+
+		// execute the statement/query
+
+		// close the connection
+
+	}
+}

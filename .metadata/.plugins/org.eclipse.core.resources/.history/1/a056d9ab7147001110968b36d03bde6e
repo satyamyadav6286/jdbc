@@ -1,0 +1,10 @@
+package com.ty;
+
+import java.io.File;
+
+public class UpdateData {
+	public static void main(String[] args) {
+		File f = new File("db.properties");
+		
+	}
+}

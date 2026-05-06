@@ -1,0 +1,15 @@
+package com.ty;
+
+public class DeleteData {
+	public static void main(String[] args) {
+		// load and register the driver
+
+		// create the connection
+
+		// create the statement
+
+		// execute the statement or query
+
+		// close the connection
+	}
+}

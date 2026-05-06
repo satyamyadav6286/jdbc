@@ -1,0 +1,13 @@
+package com.ty;
+
+import java.sql.Connection;
+import java.sql.SQLException;
+import java.sql.Statement;
+
+public class UpdateData {
+	public static void main(String[] args) throws SQLException {
+		Connection connection = ConnectionPool.getConnection();
+
+		Statement statement = connection.createStatement();
+	}
+}

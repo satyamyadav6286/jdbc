@@ -1,0 +1,7 @@
+package com.ty;
+
+public class UpdateData {
+	public static void main(String[] args) {
+		
+	}
+}

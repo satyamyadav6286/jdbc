@@ -1,0 +1,25 @@
+package com.ty;
+
+import java.io.File;
+import java.io.FileInputStream;
+import java.io.IOException;
+import java.util.Properties;
+
+public class UpdateData {
+	public static void main(String[] args) throws IOException {
+		// load and register the driver
+		File f = new File("db.properties");
+		FileInputStream fileInputStream = new FileInputStream(f);
+		Properties p = new Properties();
+		p.load(fileInputStream);
+
+		// create the connection
+
+		// create the statement
+
+		// execute the statement or query
+
+		// close the connection
+
+	}
+}

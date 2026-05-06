@@ -1,0 +1,13 @@
+package com.ty;
+
+import java.sql.DriverManager;
+
+public class InsertData {
+	public static void main(String[] args) throws ClassNotFoundException {
+		Class.forName("org.postgresql.Driver");
+		
+		try(DriverManager.getConnection("jdbc:postgresql://localhost:5432/jdbcconnection?user=postgres&password=root")){
+			
+		}
+	}
+}

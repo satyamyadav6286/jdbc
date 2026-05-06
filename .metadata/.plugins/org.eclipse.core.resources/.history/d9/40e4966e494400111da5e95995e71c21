@@ -1,0 +1,4 @@
+driverclasspath = org.postgresql.Driver
+url = jdbc:postgresql://localhost:5432/database3
+user = postgres
+password

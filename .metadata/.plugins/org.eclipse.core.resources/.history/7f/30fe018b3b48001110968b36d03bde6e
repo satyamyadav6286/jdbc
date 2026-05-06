@@ -1,0 +1,11 @@
+package com.ty;
+
+import java.sql.Connection;
+import java.sql.DriverManager;
+
+public class FetchData {
+	public static void main(String[] args) throws ClassNotFoundException {
+		Class.forName("org.postgresql.Driver");
+
+	}
+}
